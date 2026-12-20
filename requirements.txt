@@ -1,0 +1,7 @@
+streamlit>=1.50
+requests
+beautifulsoup4
+openpyxl
+pandas
+python-docx
+pypdf
